@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yamaha WR450F - Dirtrush Motors</title>
+
+<!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+
+<style>
+  body { background: #f5f5f5; scroll-behavior: smooth; }
+  
+  /* HERO */
+  .hero {
+    position: relative;
+    height: 50vh;
+    min-height: 300px;
+    overflow: hidden;
+  }
+  .hero img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .hero-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 3rem;
+    font-weight: bold;
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.7);
+    background: rgba(0,0,0,0.4);
+    padding: 20px 40px;
+    border-radius: 10px;
+    text-align: center;
+  }
+  @media(max-width:768px){ .hero-text { font-size:1.8rem; padding:15px 20px; } }
+
+  /* CONTENT */
+  section { padding: 60px 10%; }
+  h2 { color: #f39c12; margin-bottom: 20px; }
+  p { font-size: 1.1rem; line-height: 1.6; }
+
+  .specs { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; margin-top: 30px; }
+  .spec-card { background: white; flex: 1 1 200px; max-width: 250px; padding: 20px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+  .spec-card h5 { color: #f39c12; margin-bottom: 10px; }
+
+  .btn-custom { background: #f39c12; color: white; padding: 12px 30px; border-radius: 8px; font-weight: bold; text-decoration: none; transition: 0.3s; }
+  .btn-custom:hover { background: #d35400; }
+</style>
+</head>
+<body>
+
+<!-- HERO SECTION -->
+<div class="hero mb-5">
+  <img src="yamaha-wr450f.jpg" alt="Yamaha WR450F">
+  <div class="hero-text">Yamaha WR450F</div>
+</div>
+
+<!-- DESCRIPTION -->
+<section class="text-center">
+  <h2>About Yamaha WR450F</h2>
+  <p>The Yamaha WR450F is a high-performance off-road motorcycle built for riders who demand speed, agility, and reliability. With a powerful 450cc engine, advanced suspension, and durable design, it dominates trails while providing smooth control and comfort.</p>
+
+  <h2>Specifications</h2>
+  <div class="specs">
+    <div class="spec-card">
+      <h5>Engine</h5>
+      <p>449cc, liquid-cooled, 4-stroke</p>
+    </div>
+    <div class="spec-card">
+      <h5>Power</h5>
+      <p>51 HP</p>
+    </div>
+    <div class="spec-card">
+      <h5>Transmission</h5>
+      <p>5-speed manual</p>
+    </div>
+    <div class="spec-card">
+      <h5>Suspension</h5>
+      <p>Fully adjustable front & rear</p>
+    </div>
+    <div class="spec-card">
+      <h5>Weight</h5>
+      <p>122 kg (dry)</p>
+    </div>
+  </div>
+
+  <br>
+  <a href="contact.html" class="btn-custom">Book a Test Ride</a>
+</section>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

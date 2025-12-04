@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dirtrush Motors - Contact Us</title>
+
+<!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+
+<style>
+  body { scroll-behavior: smooth; background:#f5f5f5; font-family:Arial, sans-serif; }
+  
+  /* MAP */
+  .map-top { width:100%; height:450px; overflow:hidden; margin-top:70px; }
+
+  /* CONTACT SECTION */
+  section { padding:60px 10%; text-align:center; }
+  section h2 { font-size:2rem; color:#f39c12; margin-bottom:20px; }
+  section p { font-size:1.1rem; max-width:800px; margin:auto 0 40px; line-height:1.6; }
+
+  form { max-width:500px; margin:auto; display:flex; flex-direction:column; gap:15px; }
+  form input, form textarea {
+    padding:12px; border-radius:8px; border:1px solid #ccc; font-size:16px;
+  }
+  form button {
+    padding:12px; border:none; background:#f39c12; color:white; font-size:16px;
+    border-radius:8px; cursor:pointer; transition:0.3s;
+  }
+  form button:hover { background:#d35400; }
+
+  footer { background:#1a1a1a; color:white; text-align:center; padding:40px 10%; }
+  footer .text-warning { margin-bottom:10px; }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm fixed-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html" style="color:#f39c12;">Dirtrush Motors</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="parts.html">Parts & Accessories</a></li>
+        <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- GOOGLE MAP -->
+<div class="map-top">
+  <iframe 
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1571.6473161560255!2d85.28014220247987!3d27.683162743518743!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39eb1872f8ebd177%3A0x910e97bc0a77acf7!2sHygenic%20Meat%20Mart!5e0!3m2!1sen!2snp!4v1764839566063!5m2!1sen!2snp" 
+    width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+  </iframe>
+</div>
+
+<!-- CONTACT FORM -->
+<section>
+  <h2>Get in Touch</h2>
+  <p><b>Need help choosing your next dirt bike? Reach out via the form below or visit our showroom.</b></p>
+  <form>
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Email Address" required>
+    <input type="tel" placeholder="Phone Number" required>
+    <textarea rows="5" placeholder="Your Message" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <h5 class="text-warning fw-bold">Dirtrush Motors</h5>
+  <p>Your trusted partner for dirt bikes, accessories & servicing.</p>
+  <div class="mb-3">
+    <a href="#" class="mx-2" style="font-size:1.6rem;color:#f39c12;"><i class="bi bi-facebook"></i></a>
+    <a href="#" class="mx-2" style="font-size:1.6rem;color:#f39c12;"><i class="bi bi-twitter"></i></a>
+    <a href="#" class="mx-2" style="font-size:1.6rem;color:#f39c12;"><i class="bi bi-instagram"></i></a>
+  </div>
+  <p class="m-0">&copy; 2025 Dirtrush Motors. All Rights Reserved.</p>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
